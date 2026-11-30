@@ -1,0 +1,13 @@
+VIA ITRIA - PACCHETTO PER VERCEL
+
+Contenuto:
+- index.html: sito Via Itria bilingue, versione estiva
+- prenotazioni.json: file iniziale richiesto dal calendario
+
+Pubblicazione consigliata:
+1. Carica questi due file in una nuova repository GitHub.
+2. In Vercel scegli Add New > Project e importa la repository.
+3. Lascia Framework Preset su Other e Build Command vuoto.
+4. Premi Deploy.
+
+Nota: la password dell'area gestione presente nel codice HTML è lato client e non costituisce una protezione sicura. Le modifiche alle prenotazioni effettuate nel browser non aggiornano automaticamente prenotazioni.json sul server: per pubblicarle, usa l'esportazione e sostituisci il file prenotazioni.json nella repository, poi ridistribuisci.
